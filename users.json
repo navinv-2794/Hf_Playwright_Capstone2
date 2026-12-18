@@ -1,0 +1,13 @@
+{
+    "validUser":    { "email": "customer@practicesoftwaretesting.com", "password": "welcome01" },
+    "adminUser":    { "email": "admin@practicesoftwaretesting.com",    "password": "welcome01" },
+    "invalidUser":  { "email": "invalid@example.com",                  "password": "wrongpassword" },
+    "customer2User": { "email": "customer2@practicesoftwaretesting.com", "password": "welcome01" },
+ 
+    "newRegistration": {
+      "firstName": "Test", "lastName": "Automation", "dob": "1990-01-15",
+      "address": "123 Test Street", "postcode": "12345", "city": "Test City",
+      "state": "Test State", "country": "United States", "phone": "5551234567",
+      "password": "Password@123"
+    }
+  }

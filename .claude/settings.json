@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": []
+  },
+  "mcpServers": {
+    "playwright-test": {
+      "command": "npx.cmd",
+      "args": ["playwright", "run-test-mcp-server"],
+      "cwd": "c:\\Users\\n.varadharaj\\Desktop\\Playwright_Capstone_2"
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "pliers": {
+    "name": "Pliers",
+    "id": "01M9D7C8PM1QJC494KXBARJGYF",
+    "billingAddress": {
+      "country": "United States of America (the)",
+      "postalCode": "12345",
+      "houseNumber": "123",
+      "street": "Test Street",
+      "city": "Test City",
+      "state": "Test State"
+    },
+    "creditCard": {
+      "number": "4111-1111-1111-1111",
+      "expiry": "12/2027",
+      "cvv": "123",
+      "holder": "Test Automation"
+    }
+  }
+}
